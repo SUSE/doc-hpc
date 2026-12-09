@@ -100,7 +100,7 @@ mpirun -n 8 /export/mpi_hello_world</screen>
     <para>create the <literal>mpiuser</literal></para>
    </step>
    <step>
-    <para>build a mpi test code</para>
+    <para>build an mpi test code</para>
    </step>
    <step>
     <para>test the mpi code over all nodes</para>
@@ -111,11 +111,11 @@ mpirun -n 8 /export/mpi_hello_world</screen>
  <sect1 xml:id="sec-testing-install">
   <title>Installation</title>
   <para>
-   To be able to test MPI on your cluster you need to install different component
+   To be able to test MPI on your cluster you need to install different components
    to get the expected services.
   </para>
   <para>
-   All nodes needs to access the NFS server, so on all nodes install
+   All nodes need to access the NFS server, so on all nodes install
    <literal>nfs-utils</literal> and enable the service:
   </para>
 
