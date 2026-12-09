@@ -77,16 +77,6 @@
   <xi:include href="spack.xml"/>
 
   <xi:include href="dolly.xml"/>
- <!--
-  <xi:include href="compilation.xml"/>
- -->
 
- <!--
-  <xi:include href="testing.xml"/>
-  -->
-
- <!--
-  <xi:include href="buildsource.xml"/>
- -->
  <xi:include href="common_legal.xml"/>
 </book>
